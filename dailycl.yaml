@@ -1,149 +1,103 @@
 proxies:
-- name: ss_149.22.87.241_443
+- name: ss_8.216.4.158_5555
   type: ss
-  server: 149.22.87.241
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: ss_149.22.87.240_443
+  server: 8.216.4.158
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_47.74.27.11_5555
   type: ss
-  server: 149.22.87.240
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: ss_149.22.87.204_443
+  server: 47.74.27.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_8.216.3.83_5555
   type: ss
-  server: 149.22.87.204
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: vmess_64.176.34.102_46130
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_8.209.197.190_5555
+  type: ss
+  server: 8.209.197.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_47.245.54.15_5555
+  type: ss
+  server: 47.245.54.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_47.245.42.226_5555
+  type: ss
+  server: 47.245.42.226
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_8.216.8.176_5555
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_8.216.18.139_5555
+  type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: ss_8.216.9.217_5555
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: vmess_188.114.99.137_443
   type: vmess
-  server: 64.176.34.102
-  port: 46130
-  uuid: 477350b2-7536-4f38-ee21-020efdde2d1d
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: guanwang.awsno.com
+  ws-path: /hls/cctv5phd.m3u8
+- name: vmess_172.67.190.164_443
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: guanwang.awsno.com
+  ws-path: /hls/cctv5phd.m3u8
+- name: vmess_Ir.wbzo.ir_2080
+  type: vmess
+  server: Ir.wbzo.ir
+  port: 2080
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
   alterId: 0
   cipher: auto
   tls: false
   network: tcp
-- name: vmess_168.138.43.75_80
+- name: vmess_fctwi.xiaoyan.io_16648
   type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  server: fctwi.xiaoyan.io
+  port: 16648
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
   alterId: 0
   cipher: auto
   tls: false
   network: ws
-  ws-path: /cctv13.m3u8
-- name: vmess_192.74.236.148_30004
-  type: vmess
-  server: 192.74.236.148
-  port: 30004
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  alterId: 64
-  cipher: auto
-  tls: true
-  network: ws
   ws-headers:
-    Host: www.91334565.xyz
-  ws-path: /path/1733477783705
-- name: vmess_172.64.154.222_443
-  type: vmess
-  server: 172.64.154.222
-  port: 443
-  uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: lg1.cfcdn1.xyz
-  ws-path: /ray
-- name: vmess_198.41.203.3_443
-  type: vmess
-  server: 198.41.203.3
-  port: 443
-  uuid: 33aa57df-1c93-4318-9fce-e850437ee781
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: lg1.cfcdn3.xyz
-  ws-path: /dongtaiwang.com
-- name: vmess_198.41.203.1_443
-  type: vmess
-  server: 198.41.203.1
-  port: 443
-  uuid: 267a9f38-40d8-4ed6-ab58-cafc67e9c933
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: lg1.cfcdn2.xyz
-  ws-path: /VHONOFZ3
-- name: vmess_172.64.152.150_443
-  type: vmess
-  server: 172.64.152.150
-  port: 443
-  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: clash6.ssr-free.xyz
-  ws-path: /dongtaiwang.com
-- name: vmess_162.159.130.234_2083
-  type: vmess
-  server: 162.159.130.234
-  port: 2083
-  uuid: ac251237-576f-40c8-a543-554960c958b1
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: or3.sfacg.uk
-  ws-path: /or3
-- name: vmess_162.159.135.234_2083
-  type: vmess
-  server: 162.159.135.234
-  port: 2083
-  uuid: ac251237-576f-40c8-a543-554960c958b1
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: or3.sfacg.uk
-  ws-path: /or3
-- name: vmess_172.66.0.1_443
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: vmess.lbw666.dpdns.org
-  ws-path: /ws
-- name: vmess_188.114.96.3_8443
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: v2ray1.dozapp.xyz
-  ws-path: /lMnsZUN4/
+    Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+  ws-path: /
 - name: vmess_172.64.80.1_8443
   type: vmess
   server: 172.64.80.1
@@ -156,18 +110,114 @@ proxies:
   ws-headers:
     Host: v2ray1.dozapp.xyz
   ws-path: /lMnsZUN4/
-- name: vmess_cindy52.ceoiii.com_36803
+- name: vmess_104.18.0.1_8443
   type: vmess
-  server: cindy52.ceoiii.com
-  port: 36803
-  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   network: ws
   ws-headers:
-    Host: ajax.microsoft.com
-  ws-path: /hls/cctv5phd.m3u8
+    Host: v2ray1.dozapp.xyz
+  ws-path: /lMnsZUN4/
+- name: vmess_ping.pe_443
+  type: vmess
+  server: ping.pe
+  port: 443
+  uuid: 3a3e263d-223f-49cc-bbdb-f7e07a55e6fe
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: by.6111.online
+  ws-path: /111111.online
+- name: vmess_141.101.114.100_443
+  type: vmess
+  server: 141.101.114.100
+  port: 443
+  uuid: 4679f00e-90ce-430d-9714-6a19367ba112
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: v2ray1.zhujicn2.org
+  ws-path: /dongtaiwang.com
+- name: vmess_141.101.114.120_443
+  type: vmess
+  server: 141.101.114.120
+  port: 443
+  uuid: 33aa57df-1c93-4318-9fce-e850437ee781
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: lg1.cfcdn3.xyz
+  ws-path: /dongtaiwang.com
+- name: vmess_138.2.122.225_443
+  type: vmess
+  server: 138.2.122.225
+  port: 443
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: lg30.cfcdn3.xyz
+  ws-path: /ray
+- name: vmess_172.64.154.102_443
+  type: vmess
+  server: 172.64.154.102
+  port: 443
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: clash6.ssr-free.xyz
+  ws-path: /dongtaiwang.com
+- name: vmess_172.64.153.150_443
+  type: vmess
+  server: 172.64.153.150
+  port: 443
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: clash6.ssr-free.xyz
+  ws-path: /dongtaiwang.com
+- name: vmess_141.101.114.102_443
+  type: vmess
+  server: 141.101.114.102
+  port: 443
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: clash6.ssr-free.xyz
+  ws-path: /dongtaiwang.com
+- name: vmess_powerservice.com_443
+  type: vmess
+  server: powerservice.com
+  port: 443
+  uuid: 0764a598-82c4-4b41-ba10-551a625beed5
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-headers:
+    Host: uk2.v2rayserv.com
+  ws-path: /
 - name: vmess_cindy50.ceoiii.com_36801
   type: vmess
   server: cindy50.ceoiii.com
@@ -204,21 +254,33 @@ proxies:
   ws-headers:
     Host: server15.9966338.xyz
   ws-path: /asivewritten
-- name: vmess_www.shopify.com_443
+- name: vmess_104.21.0.1_80
   type: vmess
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-headers:
+    Host: vmess.lbw666.dpdns.org
+  ws-path: /ws
+- name: vmess_104.17.77.77_8443
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   ws-headers:
-    Host: guanwang.awsno.com
-  ws-path: /hls/cctv5phd.m3u8
-- name: vmess_188.114.99.137_443
+    Host: v2ray1.dozapp.xyz
+  ws-path: /lMnsZUN4/
+- name: vmess_www.shopify.com_443
   type: vmess
-  server: 188.114.99.137
+  server: www.shopify.com
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -252,71 +314,18 @@ proxies:
   ws-headers:
     Host: guanwang.awsno.com
   ws-path: /hls/cctv5phd.m3u8
-- name: vmess_172.66.142.170_443
-  type: vmess
-  server: 172.66.142.170
-  port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-headers:
-    Host: id2.nathaya.web.id
-  ws-path: /whatever/vmess
-- name: vmess_dp8yk.xiaoyan.io_16616
-  type: vmess
-  server: dp8yk.xiaoyan.io
-  port: 16616
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-headers:
-    Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-  ws-path: /
-- name: trojan_104.17.128.1_2096
-  type: trojan
-  server: 104.17.128.1
-  port: 2096
-  password: auto
-- name: trojan_sclass-01.catcat321.com_20103
+- name: trojan_sclass-01.catcat321.com_20123
   type: trojan
   server: sclass-01.catcat321.com
-  port: 20103
-  password: d7563108-615c-4338-a7bd-77f359869a4a
+  port: 20123
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
   sni: hk.catxstar.com
-- name: trojan_sclass-b1.catcat321.com_20051
+- name: trojan_66.163.114.166_443
   type: trojan
-  server: sclass-b1.catcat321.com
-  port: 20051
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: hk.catxstar.com
-- name: trojan_sclass-c2.catcat321.com_20051
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20051
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  sni: hk.catxstar.com
-- name: trojan_103.11.76.183_443
-  type: trojan
-  server: 103.11.76.183
+  server: 66.163.114.166
   port: 443
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  sni: likejennie.pages.dev
-- name: trojan_167.82.76.27_443
-  type: trojan
-  server: 167.82.76.27
-  port: 443
-  password: MiTiVPN
-  sni: ssl.fastly.com
-- name: trojan_151.101.110.219_443
-  type: trojan
-  server: 151.101.110.219
-  port: 443
-  password: Mitivpn
-  sni: ssl.fastly.com
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: blog.findconnectwithemployersandbuildprofessionalnetwork.com
 - name: trojan_104.18.152.152_443
   type: trojan
   server: 104.18.152.152
@@ -370,42 +379,55 @@ proxies:
   port: 443
   password: humanity
   sni: www.ignitelimit.com
+- name: trojan_sclass-00.catcat321.com_20103
+  type: trojan
+  server: sclass-00.catcat321.com
+  port: 20103
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  sni: hk.catxstar.com
+- name: trojan_sclass-01.catcat321.com_20103
+  type: trojan
+  server: sclass-01.catcat321.com
+  port: 20103
+  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
+  sni: hk.catxstar.com
 proxy-groups:
 - name: Auto
   type: select
   proxies:
-  - ss_149.22.87.241_443
-  - ss_149.22.87.240_443
-  - ss_149.22.87.204_443
-  - vmess_64.176.34.102_46130
-  - vmess_168.138.43.75_80
-  - vmess_192.74.236.148_30004
-  - vmess_172.64.154.222_443
-  - vmess_198.41.203.3_443
-  - vmess_198.41.203.1_443
-  - vmess_172.64.152.150_443
-  - vmess_162.159.130.234_2083
-  - vmess_162.159.135.234_2083
-  - vmess_172.66.0.1_443
-  - vmess_188.114.96.3_8443
+  - ss_8.216.4.158_5555
+  - ss_47.74.27.11_5555
+  - ss_8.216.3.83_5555
+  - ss_8.209.197.190_5555
+  - ss_47.245.54.15_5555
+  - ss_47.245.42.226_5555
+  - ss_8.216.8.176_5555
+  - ss_8.216.18.139_5555
+  - ss_8.216.9.217_5555
+  - vmess_188.114.99.137_443
+  - vmess_172.67.190.164_443
+  - vmess_Ir.wbzo.ir_2080
+  - vmess_fctwi.xiaoyan.io_16648
   - vmess_172.64.80.1_8443
-  - vmess_cindy52.ceoiii.com_36803
+  - vmess_104.18.0.1_8443
+  - vmess_ping.pe_443
+  - vmess_141.101.114.100_443
+  - vmess_141.101.114.120_443
+  - vmess_138.2.122.225_443
+  - vmess_172.64.154.102_443
+  - vmess_172.64.153.150_443
+  - vmess_141.101.114.102_443
+  - vmess_powerservice.com_443
   - vmess_cindy50.ceoiii.com_36801
   - vmess_www.true.th_80
   - vmess_hk2.998998.best_443
+  - vmess_104.21.0.1_80
+  - vmess_104.17.77.77_8443
   - vmess_www.shopify.com_443
-  - vmess_188.114.99.137_443
   - vmess_104.18.42.163_443
   - vmess_172.64.145.93_443
-  - vmess_172.66.142.170_443
-  - vmess_dp8yk.xiaoyan.io_16616
-  - trojan_104.17.128.1_2096
-  - trojan_sclass-01.catcat321.com_20103
-  - trojan_sclass-b1.catcat321.com_20051
-  - trojan_sclass-c2.catcat321.com_20051
-  - trojan_103.11.76.183_443
-  - trojan_167.82.76.27_443
-  - trojan_151.101.110.219_443
+  - trojan_sclass-01.catcat321.com_20123
+  - trojan_66.163.114.166_443
   - trojan_104.18.152.152_443
   - trojan_104.18.152.50_443
   - trojan_104.18.152.77_443
@@ -415,6 +437,8 @@ proxy-groups:
   - trojan_www.ignitelimit.com_443
   - trojan_104.18.152.208_443
   - trojan_104.18.152.133_443
+  - trojan_sclass-00.catcat321.com_20103
+  - trojan_sclass-01.catcat321.com_20103
 rules:
 - DOMAIN-SUFFIX,google.com,Auto
 - FINAL,Auto
